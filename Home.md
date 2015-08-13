@@ -12,11 +12,12 @@ I'll be updating the wiki with sequence diagrams like one below asap.
 
 http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCmd1aS0-b214X3NlcnZlcjogcGxheQpub3RlIHJpZ2h0IG9mIGd1aTogTm90ZSB0ZXh0CgAkCi0-ABYFUGxheSBSZXNwb25zZQ&s=roundgreen
 
+{{sequence}}
 {{{{{{ blue-modern
     alice->bob: Test
     bob->alice: Test response
 }}}}}}
-
+{{/sequence}}
 
 @startuml
 Alice -> Bob: Authentication Request
