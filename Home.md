@@ -11,19 +11,9 @@ downloader (downloader manager for online media)
 I'll be updating the wiki with sequence diagrams like one below asap.
 ![](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCmd1aS0-b214X3NlcnZlcjogcGxheQpub3RlIHJpZ2h0IG9mIGd1aTogTm90ZSB0ZXh0CgAkCi0-ABYFUGxheSBSZXNwb25zZQ&s=roundgreen)
 
-http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCmd1aS0-b214X3NlcnZlcjogcGxheQpub3RlIHJpZ2h0IG9mIGd1aTogTm90ZSB0ZXh0CgAkCi0-ABYFUGxheSBSZXNwb25zZQ&s=roundgreen
+<div class=wsd wsd_style="modern-blue" ><pre>
 
-{{sequence}}
-{{{{{{ blue-modern
-    alice->bob: Test
-    bob->alice: Test response
-}}}}}}
-{{/sequence}}
+Alice->Bob: Authentication Request
+Bob-->Alice: Authentication Response
 
-@startuml
-Alice -> Bob: Authentication Request
-Bob --> Alice: Authentication Response
-
-Alice -> Bob: Another authentication Request
-Alice <-- Bob: another authentication Response
-@enduml
+</pre></div><script type="text/javascript" src="http://www.websequencediagrams.com/service.js"></script>
