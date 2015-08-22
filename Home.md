@@ -17,7 +17,8 @@ I'll be updating the wiki with sequence diagrams like one below asap.
 
 This describes method on running Python Flask code under apache daemon trough mod_wsgi interface:  
 
-1. Install mod_wsgi (for python2 code)
+1. Install mod_wsgi (for python2 code)  
+
 `apt-get install libapache2-mod-wsgi`
 
 2. Copy the .wsgi file 
