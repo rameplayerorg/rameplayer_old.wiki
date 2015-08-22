@@ -20,14 +20,22 @@ This describes method on running Python Flask code under apache daemon trough mo
 1. Install mod_wsgi (for python2 code)
 `apt-get install libapache2-mod-wsgi`
 
-2. Create .wsgi file 
+2. Copy the .wsgi file 
+copy the 
 
+`/rameplayer/webgui/vili/api/rest_server.wsgi`
+
+to directory  
+
+`/var/www/api`
 
 Reference: http://flask.pocoo.org/docs/0.10/deploying/mod_wsgi/
 
-copy the 
+3. Copy apache configuration  
+ 
+(.httaccess approach didn't work and we have access anyway to apache main config)  
 
-[a relative link](http://github.com/rameplayerorg/rameplayer/platforms/raspian/etc/apache2/sites-available/default)
+copy the 
 
  `platforms/raspian/etc/apache2/sites-available/default`  
 
