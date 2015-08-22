@@ -27,6 +27,8 @@ Reference: http://flask.pocoo.org/docs/0.10/deploying/mod_wsgi/
 
 copy the 
 
+[a relative link](platforms/raspian/etc/apache2/sites-available/default)
+
  `platforms/raspian/etc/apache2/sites-available/default`  
 
 to  
