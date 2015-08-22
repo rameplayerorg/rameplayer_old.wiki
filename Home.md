@@ -8,9 +8,10 @@ lcd_server
 media_indexer (reads the metadata)  
 downloader (downloader manager for online media)  
 
-I'll be updating the wiki with sequence diagrams like one below asap.
-![](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCmd1aS0-b214X3NlcnZlcjogcGxheQpub3RlIHJpZ2h0IG9mIGd1aTogTm90ZSB0ZXh0CgAkCi0-ABYFUGxheSBSZXNwb25zZQ&s=roundgreen)
-[edit diagram](http://www.websequencediagrams.com/?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCmd1aS0-b214X3NlcnZlcjogcGxheQpub3RlIHJpZ2h0IG9mIGd1aTogTm90ZSB0ZXh0CgAkCi0-ABYFUGxheSBSZXNwb25zZQ&s=roundgreen)
+# REST calls
+![](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgTWV0YWRhdGEgQ3JlYXRpb24gJiBTZXJ2aW5nCgp3ZWJfZ3VpLT4AAgc6IGluaXQKcmVzdF9zZXJ2ZXItPgACCwAYB20ATAcAGgkAAg86IHJlYWRzIG1lZGlhZmlsZXMgCm5vdGUgcmlnaHQgb2YgACARY3JlYXRlcyAuanNvbi0ALgZ0byAAOAV5c3RlbQCBIQorAIEEDVJlcXVlc3QASQkAgSEbcmVhZABxCQBVBgCBCA8ASw9hZACBCgcgZnJvbQCBAgsgAIIVDS0-LQCCNglSZXR1cm4AgUEH&s=roundgreen)  
+
+[edit](http://www.websequencediagrams.com/?lz=dGl0bGUgTWV0YWRhdGEgQ3JlYXRpb24gJiBTZXJ2aW5nCgp3ZWJfZ3VpLT4AAgc6IGluaXQKcmVzdF9zZXJ2ZXItPgACCwAYB20ATAcAGgkAAg86IHJlYWRzIG1lZGlhZmlsZXMgCm5vdGUgcmlnaHQgb2YgACARY3JlYXRlcyAuanNvbi0ALgZ0byAAOAV5c3RlbQCBIQorAIEEDVJlcXVlc3QASQkAgSEbcmVhZABxCQBVBgCBCA8ASw9hZACBCgcgZnJvbQCBAgsgAIIVDS0-LQCCNglSZXR1cm4AgUEH&s=roundgreen)
 
 
 ## Installing Python Flask web framework in Raspian: 
