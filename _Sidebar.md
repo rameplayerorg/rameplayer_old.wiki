@@ -1,5 +1,5 @@
-* [Home][home]
+* [Home][Home]
 * [REST in Raspian][REST in Raspian]
 
-[home]: https://github.com/rameplayerorg/rameplayer/wiki/wiki/Home
+[Home]: https://github.com/rameplayerorg/rameplayer/wiki/
 [REST in Raspian]: https://github.com/rameplayerorg/rameplayer/wiki#installing-python-flask-web-framework-in-raspian
