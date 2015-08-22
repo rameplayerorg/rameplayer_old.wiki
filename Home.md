@@ -17,11 +17,11 @@ I'll be updating the wiki with sequence diagrams like one below asap.
 
 This describes method on running Python Flask code under apache daemon trough mod_wsgi interface:  
 
-1. Install mod_wsgi (for python2 code)  
+1 Install mod_wsgi (for python2 code)  
 
 `apt-get install libapache2-mod-wsgi`
 
-2. Copy the .wsgi file 
+2 Copy the .wsgi file 
 copy the 
 
 `/rameplayer/webgui/vili/api/rest_server.wsgi`
@@ -32,9 +32,9 @@ to directory
 
 Reference: http://flask.pocoo.org/docs/0.10/deploying/mod_wsgi/
 
-3. Copy apache configuration  
+3 Copy apache configuration  
  
-(.httaccess approach didn't work and we have access anyway to apache main config)  
+(.httaccess approach didn't work and when running with RaspberryPi have access anyway to apache main config)  
 
 copy the 
 
