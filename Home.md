@@ -36,7 +36,9 @@ it contains the (api) Directory directive and pointer for .wsgi file that points
 
 ## Installing Python Flask web framework in Mac and running as it own webserver (for development): 
 `sudo easy_install pip  
+
 sudo pip install Flask  
+
 python rest_server.py `
 
 
