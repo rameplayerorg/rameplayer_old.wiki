@@ -18,15 +18,15 @@ I'll be updating the wiki with sequence diagrams like one below asap.
 This describes method on running Python Flask code under apache daemon trough mod_wsgi interface:  
 
 copy the 
+
      `platforms/raspian/etc/apache2/sites-available/default `
-to 
+to  
+
      `/etc/apache2/sites-available/default`
 
 it contains the (api) Directory directive and pointer for .wsgi file that points to Python Flask code. 
 
-## Installing Python Flask web framework in Mac (for development):
-
-Running as it own webserver. 
-'sudo easy_install pip
-'sudo pip install Flask
-'python rest_server.py 
+## Installing Python Flask web framework in Mac and running as it own webserver (for development): 
+`sudo easy_install pip`
+`sudo pip install Flask`
+`python rest_server.py `
