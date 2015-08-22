@@ -21,7 +21,7 @@ This describes method on running Python Flask code under apache daemon trough mo
 
 `apt-get install libapache2-mod-wsgi`
 
-2 Copy the .wsgi file 
+2 Copy the .wsgi file (and ofcourse the .py file)
 copy the 
 
 `/rameplayer/webgui/vili/api/rest_server.wsgi`
@@ -56,3 +56,4 @@ it contains the (api) Directory directive and pointer for .wsgi file that points
 
 ## Things to consider:
 * REST API only answer 192.168.*.* or 10.*.*.* calls?
+* Disable the download possibility of py and wsgi files?
