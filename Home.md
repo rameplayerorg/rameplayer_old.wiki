@@ -1,7 +1,5 @@
 Welcome to the rameplayer wiki!  
 
-{"gitdown": "gitinfo", "name": "url"}
-
 The foremost purpose of this wiki is to define the interactions between different services and GUI.  
 
 Services:
