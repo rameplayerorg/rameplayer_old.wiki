@@ -11,3 +11,18 @@ downloader (downloader manager for online media)
 I'll be updating the wiki with sequence diagrams like one below asap.
 ![](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCmd1aS0-b214X3NlcnZlcjogcGxheQpub3RlIHJpZ2h0IG9mIGd1aTogTm90ZSB0ZXh0CgAkCi0-ABYFUGxheSBSZXNwb25zZQ&s=roundgreen)
 [edit diagram](http://www.websequencediagrams.com/?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCmd1aS0-b214X3NlcnZlcjogcGxheQpub3RlIHJpZ2h0IG9mIGd1aTogTm90ZSB0ZXh0CgAkCi0-ABYFUGxheSBSZXNwb25zZQ&s=roundgreen)
+
+
+Installing Python Flask web framework in Raspian: 
+
+This describes method on running Python Flask code under apache daemon trough mod_wsgi interface:  
+
+copy the 
+     platforms/raspian/etc/apache2/sites-available/default 
+to 
+     /etc/apache2/sites-available/default
+
+it contains the (api) Directory directive and pointer for .wsgi file that points to Python Flask code. 
+
+
+ 
