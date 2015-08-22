@@ -17,6 +17,14 @@ I'll be updating the wiki with sequence diagrams like one below asap.
 
 This describes method on running Python Flask code under apache daemon trough mod_wsgi interface:  
 
+1. Install mod_wsgi (for python2 code)
+`apt-get install libapache2-mod-wsgi`
+
+2. Create .wsgi file 
+
+
+Reference: http://flask.pocoo.org/docs/0.10/deploying/mod_wsgi/
+
 copy the 
 
      `platforms/raspian/etc/apache2/sites-available/default `
@@ -30,3 +38,7 @@ it contains the (api) Directory directive and pointer for .wsgi file that points
 `sudo easy_install pip`
 `sudo pip install Flask`
 `python rest_server.py `
+
+
+Things to consider:
+* REST API only answer 192.168.*.* or 10.*.*.* calls?
