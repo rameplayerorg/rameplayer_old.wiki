@@ -83,7 +83,7 @@ JSON:
 
        		"tracks": 1,  
 
-       		"title": "Song's title",  
+       		"title": "Song title",  
 
        		"filename": "file_001.mp3",  
 
