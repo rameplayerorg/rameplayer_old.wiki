@@ -71,16 +71,16 @@ fields 	string	(OPTIONAL)
 
 JSON:
 `{"album_id": 1, "album": "Album Name", "artist": "Album Artist", `
-          `"tracks": [{  `
-       		`"tracks": 1,  `
-       		`"title": "Song's title"  `
-       		`"format": {`
-       			`"filename": "file_001.mp3",`
-    			`"duration": "142.031756"`
-   		`},`
-    `// Another track`
-    `] `
-    `}`
+          "tracks": [{  
+       		"tracks": 1,  
+       		"title": "Song's title"  
+       		"format": {
+       			"filename": "file_001.mp3",
+    			"duration": "142.031756"
+   		},
+    // Another track
+    ] 
+    }`
 
 RETURNS:
 200 OK
