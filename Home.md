@@ -15,25 +15,32 @@ downloader (downloader manager for online media)
 
 
 # REST API
-Some Fundemental Decissions:
-1. RESTfull api
+##Some Fundemental Decissions:  
+
+1. RESTfull API  
+
 Tries to follow general guidelines at least what comes to retrieving metadata, but because it uses only JSON and have some RPC commands it is not 100% pure. It uses HTTP status codes to signify success or failure of some sort.
 http://www.restapitutorial.com/httpstatuscodes.html
 
-2. There is NO authentication
+2. There is NO authentication  
+
 Any client able to access the rameplayer will be able to get information provided by the API. Later we can add authentication if needed or limit request to come only on LAN.
 
-3. In rameplayer context REST client and servers are as follows:
+3. In rameplayer context REST client and servers are as follows:  
+
 - client is Web GUI
 - server is the rest_service 
 
-4. No Case sensitivity
+4. No Case sensitivity  
+
 use of "_" when have to make separation between words
 
-5. JSON only
+5. JSON only  
+
 in HTTP request "Accept: application/json"
 in HTTP response "Content-Type: application/json"
-6. Time information delivery using ISO 8601
+
+6. Time information delivery using ISO 8601  
 
 https://en.wikipedia.org/wiki/ISO_8601
 
@@ -41,19 +48,7 @@ https://en.wikipedia.org/wiki/ISO_8601
 
 E.g. to be used in time defined playback
 
-7. Original metadata value's are inherited when returning values to client 
-
-so if you see album param in json structure it is the original param from file's metadata
-
-This choise however forces to use prefix for differentiation of derived params.
-
-E.g. the album id returned by the API is (which is longer than just id :(.
-
-medialib_album_id
-
-This request came from Jetro.
-
-8. It uses URI to specify id's instead of query parameters
+7. It uses URI to specify id's instead of query parameters  
 
 e.g. GET /api/media/albums/1 instead of
 
@@ -61,15 +56,9 @@ GET /api/media/albums?id=1
 
 Because in REST query is used like it names says query of items not as singular way to refer them.
 
-9. Use of plurals when items can be many (albums, tracks) when only one is possible using singular (player)
+9. Use of plurals when items can be many (albums, tracks) when only one is possible using singular (player)  
 
-
-
-
-
-
-
-REST API CALLS:
+##REST API CALLS:
 
 1. GET /api/media/albums/1
 Returns Album id number 1 from media library
