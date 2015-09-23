@@ -60,7 +60,7 @@ Because in REST query is used like it names says query of items not as singular 
 
 ##REST API CALLS:
 
-1. GET /api/media/albums/1
+### GET /api/media/albums/1
 Returns Album id number 1 from media library
 
 USE:
@@ -71,41 +71,16 @@ fields 	string	(OPTIONAL)
 
 JSON:
 {
-	"medialib_album_id": 1,
+	"album_id": 1,
   	"album": "Album Name",
   	"artist": "Album Artist",
-  	"medialib_tracks": [{
-    		"medialib_track_no": 1,
-    		"tiltle": "Song's title"
-		"lyrics-eng":"Song lyrics here.."
+  	"tracks": [{
+    		"tracks": 1,
+    		"title": "Song's title"
     		"format": {
-    				"filename": "file_001.mp3",
+    			"filename": "file_001.mp3",
 			"duration": "142.031756",
-		},
-    		"chapters": [{
-            		"id": 0,
-            		"time_base": "1/2997",
-            		"start": 0,
-            		"start_time": "0.000000",
-            		"end": 6100,
-            		"end_time": "2.035369",
-            		"tags": {
-                		"title": "Start"
-            		}
-        	},
-       	 	{
-            		"id": 1,
-            		"time_base": "1/2997",
-            		"start": 6100,
-            		"start_time": "2.035369",
-            		"end": 33200,
-            		"end_time": "11.077744",
-            		"tags": {
-                		"title": "Chapter 1"
-            		}
-        	}],
-  	},]
-// Another Track here .. 
+		}, 
 }
 
 RETURNS:
