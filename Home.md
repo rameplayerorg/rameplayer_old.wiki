@@ -72,11 +72,8 @@ fields 	string	(OPTIONAL)
 JSON:
 `    {
     	"album_id": 1,  
-
       	"album": "Album Name",  
-
      	"artist": "Album Artist",  
-
       	"tracks": [{  
 
        		"tracks": 1,  
