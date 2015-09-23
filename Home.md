@@ -71,12 +71,18 @@ fields 	string	(OPTIONAL)
 
 JSON:
 `    {
-    	"album_id": 1,
-      	"album": "Album Name",
-     	"artist": "Album Artist",
-      	"tracks": [{
-       		"tracks": 1,
-       		"title": "Song's title"
+    	"album_id": 1,  
+
+      	"album": "Album Name",  
+
+     	"artist": "Album Artist",  
+
+      	"tracks": [{  
+
+       		"tracks": 1,  
+
+       		"title": "Song's title"  
+
        		"format": {
        			"filename": "file_001.mp3",
     			"duration": "142.031756"
@@ -125,9 +131,10 @@ GUI can selectively get more info (e.g. chapters) from specific track
 
 JSON:
 {
-    		"medialib_track_no": 1,
-    		"tiltle": "Song's title"
-	"lyrics-eng":"Song lyrics here.."
+    		"medialib_track_no": 1,  
+
+    		"title": "Song's title"  
+
     		"format": {
     			medialib_filepath: "file_001.mp3",
 		"duration": "142.031756",
