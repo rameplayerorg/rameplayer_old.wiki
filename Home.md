@@ -70,7 +70,7 @@ PARAMS:
 fields 	string	(OPTIONAL)
 
 JSON:  
-<CODE>
+```json
 {  
     "album_id": 1,  
     "album": "Album Name",  
@@ -84,7 +84,8 @@ JSON:
          // Another track
     ] 
 }
-</CODE>
+'''
+
 RETURNS:
 200 OK
 404 Not Found
