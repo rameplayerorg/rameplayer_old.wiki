@@ -86,40 +86,22 @@ JSON:
 }
 ```
 
-RETURNS:
-200 OK
-404 Not Found
+RETURNS:\\
+200 OK\\
+404 Not Found\\
 
-COMMENTS:
-1.1 not repeating the artist and album info in track-array (since with jw-media there are always the same usually something like this for all tracks: "artist": "Watch Tower Bible and Tract Society of PA", "album": "MUSIC—Piano, Sing to Jehovah")
+COMMENTS:\\
+1.1 not repeating the artist and album info in track-array (since with jw-media there are always the same usually something like this for all tracks: "artist": "Artist NAme", "album": "MUSIC—Piano")
 1.2 I did selectively copy the ffprope metada (not returning all the info). You have to dig the originals to see what i didn't include..
 1.3 I copied the ffprope produced format section as it's own object inside track object.
-1.4 To speed up the initial GUI population I added fields param:
-Since including all the existing metadata (like chapter data) would lead into large json not needed in all cases. This will ensure maximum flexibility and speed when constructing GUI e.g. in the case of Bible view.
+1.4 To speed up the initial GUI population you can give the tag names you want to includ:
+Since including all the existing metadata (like chapter data) would lead into large json not needed in all cases. This will ensure maximum flexibility and speed when constructing GUI e.g. in the case of AV book view.
 Reference:
 https://developers.google.com/+/web/api/rest/#partial-response
 
-E.g. call with fields=album, medialib_tracks(medialib_track_no, tiltle, format) 
-would return following json:
-
-"medialib_album_id": 1,
-  	"album": "Album Name",
-  	"medialib_tracks": [{
-    		"medialib_track_no": 1,
-    		"tiltle": "Song's title"
-    		"format": {
-    				"filename": "file_001.mp3",
-			"medialib_filepath": "/media/songs/file_001.mp3"
-			"duration": "142.031756",
-		},
-	  	},]
-// Another Track here .. 
-}
-
-
+e.g. track&title 
 
 ***
-
 
 2. GET /api/media/albums/2/tracks/1
 Returns the track info for specified album 2 and track 1
@@ -127,6 +109,7 @@ Returns the track info for specified album 2 and track 1
 USE:
 GUI can selectively get more info (e.g. chapters) from specific track
 
+```json
 JSON:
 {
     		"medialib_track_no": 1,  
@@ -160,10 +143,13 @@ JSON:
             	}
         	}]
 }
+```
 
 RETURNS:
 200 OK
 404 Not Found
+
+***
 
 3. POST /api/player/play?filepath="/media/002.m4v"
 OR
@@ -199,6 +185,8 @@ Or do we want to support both approaches? So depending the GUI it can either sen
 
 3.3 I ended up using following verb syntax in the URI i.e. having a command play there (which is not according to REST principles that do not work together with RPC needs - I studied quite a bit..) but I preferred that over query action=play syntax.
 
+***
+
 4. POST /api/player/stop
 
 USE:
@@ -213,6 +201,8 @@ nothing
 RETURNS:
 200 OK
 500 Internal Server Error
+
+***
 
 5. POST /api/player/pause
 
@@ -229,6 +219,8 @@ RETURNS:
 200 OK
 500 Internal Server Error
 
+***
+
 6. POST /api/player/resume
 
 USE:
@@ -244,6 +236,7 @@ RETURNS:
 200 OK
 500 Internal Server Error
 
+***
 
 7. POST /api/player/prepare?filepath="/media/002.m4v"
 
