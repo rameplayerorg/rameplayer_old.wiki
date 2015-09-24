@@ -86,13 +86,13 @@ JSON:
 }
 ```
 
-RETURNS:\\
+RETURNS:  
 
-200 OK\\
+200 OK  
 
-404 Not Found\\
+404 Not Found  
 
-COMMENTS:\\
+COMMENTS:  
 
 1.1 not repeating the artist and album info in track-array (since with jw-media there are always the same usually something like this for all tracks: "artist": "Artist NAme", "album": "MUSIC—Piano")
 1.2 I did selectively copy the ffprope metada (not returning all the info). You have to dig the originals to see what i didn't include..
