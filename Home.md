@@ -106,7 +106,7 @@ e.g. track&title
 
 ***
 
-2. GET /api/media/albums/2/tracks/1
+### GET /api/media/albums/2/tracks/1
 Returns the track info for specified album 2 and track 1
 
 USE:
@@ -148,20 +148,22 @@ JSON:
 }
 ```
 
-RETURNS:
-200 OK
-404 Not Found
+RETURNS:  
+
+200 OK  
+
+404 Not Found  
 
 ***
 
-3. POST /api/player/play?filepath="/media/002.m4v"
+### POST /api/player/play?filepath="/media/002.m4v"
 OR
 POST /api/player/play?album=1&track=2
 
-USE:
+USE:  
 Commanding the player to start playing media optionally specified to start delay time or some absolute time.
 
-PARAMS:
+PARAMS:  
 filepath			string 	
 OR
 album			number
@@ -190,7 +192,7 @@ Or do we want to support both approaches? So depending the GUI it can either sen
 
 ***
 
-4. POST /api/player/stop
+### POST /api/player/stop
 
 USE:
 Commanding the player to stop current playback
@@ -207,7 +209,7 @@ RETURNS:
 
 ***
 
-5. POST /api/player/pause
+### POST /api/player/pause
 
 USE:
 Commanding the player to pause current playback
@@ -224,7 +226,7 @@ RETURNS:
 
 ***
 
-6. POST /api/player/resume
+### POST /api/player/resume
 
 USE:
 Commanding the player to resume (play) current playback
@@ -241,23 +243,30 @@ RETURNS:
 
 ***
 
-7. POST /api/player/prepare?filepath="/media/002.m4v"
+### POST /api/player/prepare?filepath="/media/002.m4v"
 
-USE:
+USE:  
+
 Commanding the player to prepare (read the file in advance to buffer)?
 
-PARAMS:
+PARAMS:  
+
 filepath	string
 
-JSON:
+JSON:  
+
 nothing
 
-RETURNS:
-200 OK
-404 Not Found
-500 Internal Server Error
+RETURNS:  
 
-COMMENTS:
+200 OK  
+
+404 Not Found  
+
+500 Internal Server Error  
+
+COMMENTS:  
+
 ?!?
 
 ## Things to consider:
